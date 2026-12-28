@@ -1,0 +1,7 @@
+n=3 D=2: 150 families with the rule, equality in all (150 with cycles, largest space 9); without the rule: strict in 150
+n=4 D=2: 120 families with the rule, equality in all (120 with cycles, largest space 33); without the rule: strict in 120
+n=4 D=3: 80 families with the rule, equality in all (65 with cycles, largest space 12); without the rule: strict in 80
+n=5 D=2: 25 families with the rule, equality in all (25 with cycles, largest space 45); without the rule: strict in 19
+n=5 D=3: 40 families with the rule, equality in all (33 with cycles, largest space 24); without the rule: strict in 34
+control D=1 (rule holds): strict in 50 of 60
+check1 OK

@@ -1,0 +1,7 @@
+n=3 k=1: one index omitted, at most 1; no index omitted, at most 2; without (*): 2
+n=4 k=1: one index omitted, at most 1; no index omitted, at most 2; without (*): 3
+n=5 k=1: one index omitted, at most 1; no index omitted, at most 2; without (*): 4
+n=4 k=2: one index omitted, at most 2; no index omitted, at most 3; without (*): 3
+n=5 k=2: one index omitted, at most 2; no index omitted, at most 3; without (*): 4
+n=5 k=3: one index omitted, at most 3; no index omitted, at most 4; without (*): 4
+check2 OK

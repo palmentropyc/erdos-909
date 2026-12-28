@@ -1,0 +1,5 @@
+n=3 D=2 R=8: 234 cells in the tube, crossing cycle exists; 300 coloured families (up to 88 cells): none crosses
+n=4 D=2 R=4: 630 cells in the tube, crossing cycle exists; 100 coloured families (up to 340 cells): none crosses
+n=4 D=3 R=7: 740 cells in the tube, crossing cycle exists; 100 coloured families (up to 224 cells): none crosses
+n=5 D=3 R=4: 2714 cells in the tube, crossing cycle exists; 100 coloured families (up to 1240 cells): none crosses
+check3 OK
