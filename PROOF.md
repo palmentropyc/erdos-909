@@ -49,7 +49,7 @@ Throughout, **D = k+1 ≥ 2**.
 ## 1. Cycles
 
 For a locally compact space F let H^e_c(F) be cohomology with compact supports and coefficients F_2,
-and H_e(F) = Hom(H^e_c(F), F_2). Standard facts:
+and H_e(F) = Hom(H^e_c(F), F_2). This is Borel–Moore homology with coefficients F_2. Standard facts (textbooks: G. E. Bredon, Sheaf Theory, 2nd ed., Springer 1997, chapters II and V; B. Iversen, Cohomology of Sheaves, Springer 1986, chapters III and IX; I did not check the numbering of the single statements there):
 
 * (H1) If A ⊂ F is closed there is a natural exact sequence
   … → H_e(A) → H_e(F) → H_e(F∖A) —∂→ H_{e-1}(A) → …. Restriction to open sets and push-forward under
